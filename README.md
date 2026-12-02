@@ -4,10 +4,11 @@
 ![Platform: Windows](https://img.shields.io/badge/platform-Windows-0078D6)
 ![Android: 14–16](https://img.shields.io/badge/Android-14%20%2F%2015%20%2F%2016-3DDC84)
 ![Version: v1.4](https://img.shields.io/badge/patch-v1.4-blue)
-本项目fork来源：https://github.com/sannkyu831/anlink-a14-patch
-让 **AnLink 3.10**（2022 年停更的最后一版）重新在 **Android 14 / 15 / 16**（含 **HyperOS 2/3、
+
+> 让 **AnLink 3.10**（2022 年停更的最后一版）重新在 **Android 14 / 15 / 16**（含 **HyperOS 2/3、
 Flyme 等**厂商 ROM）上完整可用：投屏、触控/键鼠输入、剪贴板同步、旋转与息屏控制。
 
+> 本项目fork来自：https://github.com/sannkyu831/anlink-a14-patch
 > 现状：AnLink 官方 2022-05 之后未再更新，内置手机端服务端停留在 scrcpy 1.25 水平。
 > Android 14 起连续移除/改动了它反射依赖的一批内部 API，于是新手机上「能连上、但黑屏 /
 > 能看不能控 / 息屏旋转失效」。上游 scrcpy 早已修复同类问题，但 AnLink 是私有 fork
